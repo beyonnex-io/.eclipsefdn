@@ -23,7 +23,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
     orgs.newRepo('ditto') {
       allow_merge_commit: true,
       allow_rebase_merge: false,
-      default_branch: "master",
+      default_branch: "main",
       delete_branch_on_merge: false,
       dependabot_security_updates_enabled: true,
       description: "Eclipse Ditto™: Digital Twin framework of Eclipse IoT - main repository",
@@ -87,7 +87,7 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
     orgs.newRepo('ditto-clients') {
       allow_merge_commit: true,
       allow_rebase_merge: false,
-      default_branch: "master",
+      default_branch: "main",
       delete_branch_on_merge: false,
       dependabot_security_updates_enabled: true,
       description: "Eclipse Ditto™: Digital Twin framework - Client SDKs for Java and JavaScript",
@@ -148,12 +148,12 @@ orgs.newOrg('iot.ditto', 'eclipse-ditto') {
     orgs.newRepo('ditto-examples') {
       allow_merge_commit: true,
       allow_update_branch: false,
-      default_branch: "master",
+      default_branch: "main",
       delete_branch_on_merge: false,
       dependabot_security_updates_enabled: true,
       description: "Eclipse Ditto™: Digital Twin framework - Examples",
       gh_pages_build_type: "legacy",
-      gh_pages_source_branch: "master",
+      gh_pages_source_branch: "main",
       gh_pages_source_path: "/",
       has_projects: false,
       has_wiki: false,
